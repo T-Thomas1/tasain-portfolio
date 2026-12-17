@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="TaSain Valdez Thomas — Software Engineer (AI/ML) translating published ML research into working systems with calibrated uncertainty.">
+  <meta name="description" content="TaSain Valdez Thomas — Software Engineer (C++ / Industrial Automation) building production software for the plant floor and the data pipeline.">
   <meta name="author" content="TaSain Valdez Thomas">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="TaSain Valdez Thomas — Software Engineer (AI/ML)">
-  <meta property="og:description" content="Software engineer with hands-on ML depth — conformal prediction, LLM-as-judge reasoning, and production software for real users.">
+  <meta property="og:title" content="TaSain Valdez Thomas — Software Engineer (C++ / Industrial Automation)">
+  <meta property="og:description" content="Software engineer with hands-on industrial automation depth: C++/SQLite systems adopted by a Tier-1 plant, SCADA (Ignition), and data pipelines.">
   <meta property="og:type" content="website">
-  <title>TaSain Valdez Thomas — Software Engineer (AI/ML)</title>
+  <title>TaSain Valdez Thomas — Software Engineer (C++ / Industrial Automation)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -37,18 +37,16 @@
   <main>
     <!-- HERO -->
     <section class="hero">
-      <div class="hero-tagline">Crafting digital excellence for AI/ML</div>
+      <div class="hero-tagline">Production software for the plant floor</div>
       <h1>TaSain <span class="name-mid">Valdez</span> <span class="name-last">Thomas</span></h1>
       <p class="subtitle">
-        Software engineer who builds production software and translates ML research into working systems — a C++/SQLite worker-matching engine adopted by a plant, a conformal-prediction BMI estimator, and a phishing-campaign simulator.
+        Software engineer who builds industrial automation and data systems for the plant floor: a C++/SQLite worker-matching engine adopted by a Tier-1 automotive plant, SCADA (Ignition) and AR vision tooling, and Python data pipelines on live machine data.
       </p>
       <div class="hero-metrics">
-        <div class="hero-metric"><div class="num">90.4%</div><div class="label">Conformal Coverage</div></div>
-        <div class="hero-metric"><div class="num">2.81</div><div class="label">MAE (BMI points)</div></div>
-        <div class="hero-metric"><div class="num">11.56%</div><div class="label">MAPE</div></div>
-        <div class="hero-metric"><div class="num">7,208</div><div class="label">Real Images</div></div>
-        <div class="hero-metric"><div class="num">6,174</div><div class="label">Labeled Images</div></div>
-        <div class="hero-metric"><div class="num">90%</div><div class="label">Prediction Interval</div></div>
+        <div class="hero-metric"><div class="num">C++</div><div class="label">SQLite · Python · Ignition</div></div>
+        <div class="hero-metric"><div class="num">Adopted</div><div class="label">by a Tier-1 plant</div></div>
+        <div class="hero-metric"><div class="num">AR</div><div class="label">Vuforia vision inspection</div></div>
+        <div class="hero-metric"><div class="num">Data</div><div class="label">Pipelines on live machine data</div></div>
       </div>
       <div class="hero-actions">
         <a href="TaSain_Thomas_Resume.pdf" download class="btn-accent">
@@ -80,11 +78,69 @@
     <section id="projects">
       <div class="section-label">Projects</div>
       <h2 class="section-title">What I've built</h2>
-      <p class="section-desc">Research-to-prototype systems at the intersection of AI and infrastructure.</p>
+      <p class="section-desc">Systems shipped to production: plant-floor automation, data pipelines, and infrastructure.</p>
       <div class="projects-list">
+        <a href="https://github.com/WSU-4110/PhishingSimulator" target="_blank" rel="noopener noreferrer" class="project-card fade-up">
+          <div class="meta">
+            <span>Node.js · MySQL · JWT · SMTP</span><span>Jan 2025 – May 2025</span>
+            <span class="repo-link">github.com/WSU-4110/PhishingSimulator ↗</span>
+          </div>
+          <div class="body">
+            <h3>Phishing Campaign Simulator (Security Awareness)</h3>
+            <p>Built a phishing-campaign simulator that sends templated emails over SMTP with a tracking pixel, logging open/click metrics in MySQL for security-awareness training.</p>
+            <ul class="highlights">
+              <li>JWT (jsonwebtoken) authentication with token-scoped separation of user vs admin views and least-privilege data access</li>
+              <li>Analytics pipeline built on a command design pattern, routing events to a formatting service</li>
+              <li>Vanilla HTML/CSS/JS front end on a Node.js backend</li>
+            </ul>
+          </div>
+        </a>
+        <a href="#" class="project-card fade-up" style="cursor:default;">
+          <div class="meta">
+            <span>Proxmox · GPU Passthrough · Homelab</span><span>Mar 2026 – Present</span>
+          </div>
+          <div class="body">
+            <h3>Homelab — Privacy-First AI Inference</h3>
+            <p>Self-hosted homelab for privacy-first AI serving — a Proxmox hypervisor with GPU passthrough running an AI agent inside a dedicated virtual machine.</p>
+            <ul class="highlights">
+              <li>Configured memory and resource allocation across nodes; assembled and connected the hardware end to end</li>
+              <li>Built for data privacy — serving models locally without third-party cloud dependencies</li>
+            </ul>
+          </div>
+        </a>
+        <a href="#" class="project-card fade-up" style="cursor:default;">
+          <div class="meta">
+            <span>Flutter · Dart · PDF · GitFlow</span><span>Jan 2026 – May 2026</span>
+          </div>
+          <div class="body">
+            <h3>Client Project — PDF Editing & File Management (Flutter)</h3>
+            <p>Capstone — Wayne State University (NDA: tech stack and role only). Team lead of a 4-person team building a Flutter collaboration app for a real client.</p>
+            <ul class="highlights">
+              <li>Personally built the PDF editor — floating toolbar (pen/pencil/eraser) layering annotations over a PDF and flattening to a single saved page, with an app-bar of undo/redo/delete/save and a text-insert command</li>
+              <li>Revised the in-app activity meter tracking user progress and time spent</li>
+              <li>Ran the team process — three weekly meetings, client communication, and a GitFlow branching/PR workflow</li>
+            </ul>
+          </div>
+        </a>
+        <a href="https://github.com/T-Thomas1/on-wheels_detailing-crm" target="_blank" rel="noopener noreferrer" class="project-card fade-up">
+          <div class="meta">
+            <span>Stripe · Telegram · Automation</span><span>May 2020 – Present</span>
+            <span class="repo-link">github.com/T-Thomas1/on-wheels_detailing-crm ↗</span>
+          </div>
+          <div class="body">
+            <h3>On-Wheels Detailing — Founder</h3>
+            <p>Founded and operate a detailing business with paying customers; wired up Stripe payment processing end to end.</p>
+            <ul class="highlights">
+              <li>Wired Stripe payments and a Telegram layer around a prompt-engineered assistant (role-play design workflow), with a no-customer-data-persisted privacy constraint</li>
+              <li>Built a Telegram agent layer delivering daily morning briefings and real-time lead alerts</li>
+              <li>Automated scheduled social content curation (M/W/F) with hashtag and engagement targeting</li>
+              <li>Deployed on DigitalOcean with Nginx, systemd, and Cloudflare DNS/SSL</li>
+            </ul>
+          </div>
+        </a>
         <a href="https://github.com/T-Thomas1/BMI-Estimator-with-Reasoning" target="_blank" rel="noopener noreferrer" class="project-card fade-up">
           <div class="meta">
-            <span>PyTorch · Conformal · LLM-as-Judge</span><span>Apr 2026 – Present</span>
+            <span>PyTorch · Conformal · LLM-as-Judge · ML growth lane</span><span>Apr 2026 – Present</span>
             <span class="repo-link">github.com/T-Thomas1/BMI-Estimator-with-Reasoning ↗</span>
           </div>
           <div class="body">
@@ -107,64 +163,6 @@
             </div>
           </div>
         </a>
-        <a href="https://github.com/WSU-4110/PhishingSimulator" target="_blank" rel="noopener noreferrer" class="project-card fade-up">
-          <div class="meta">
-            <span>Node.js · MySQL · JWT · SMTP</span><span>Jan 2025 – May 2025</span>
-            <span class="repo-link">github.com/WSU-4110/PhishingSimulator ↗</span>
-          </div>
-          <div class="body">
-            <h3>Phishing Campaign Simulator (Security Awareness)</h3>
-            <p>Built a phishing-campaign simulator that sends templated emails over SMTP with a tracking pixel, logging open/click metrics in MySQL for security-awareness training.</p>
-            <ul class="highlights">
-              <li>JWT (jsonwebtoken) authentication with token-scoped separation of user vs admin views and least-privilege data access</li>
-              <li>Analytics pipeline built on a command design pattern, routing events to a formatting service</li>
-              <li>Vanilla HTML/CSS/JS front end on a Node.js backend</li>
-            </ul>
-          </div>
-        </a>
-        <a href="#" class="project-card fade-up" style="cursor:default;">
-          <div class="meta">
-            <span>Flutter · Dart · PDF · GitFlow</span><span>Jan 2026 – May 2026</span>
-          </div>
-          <div class="body">
-            <h3>Client Project — PDF Editing & File Management (Flutter)</h3>
-            <p>Capstone — Wayne State University (NDA: tech stack and role only). Team lead of a 4-person team building a Flutter collaboration app for a real client.</p>
-            <ul class="highlights">
-              <li>Personally built the PDF editor — floating toolbar (pen/pencil/eraser) layering annotations over a PDF and flattening to a single saved page, with an app-bar of undo/redo/delete/save and a text-insert command</li>
-              <li>Revised the in-app activity meter tracking user progress and time spent</li>
-              <li>Ran the team process — three weekly meetings, client communication, and a GitFlow branching/PR workflow</li>
-            </ul>
-          </div>
-        </a>
-        <a href="#" class="project-card fade-up" style="cursor:default;">
-          <div class="meta">
-            <span>Proxmox · GPU Passthrough · Homelab</span><span>Mar 2026 – Present</span>
-          </div>
-          <div class="body">
-            <h3>Homelab — Privacy-First AI Inference</h3>
-            <p>Self-hosted homelab for privacy-first AI serving — a Proxmox hypervisor with GPU passthrough running an AI agent inside a dedicated virtual machine.</p>
-            <ul class="highlights">
-              <li>Configured memory and resource allocation across nodes; assembled and connected the hardware end to end</li>
-              <li>Built for data privacy — serving models locally without third-party cloud dependencies</li>
-            </ul>
-          </div>
-        </a>
-        <a href="https://github.com/T-Thomas1/on-wheels_detailing-crm" target="_blank" rel="noopener noreferrer" class="project-card fade-up">
-          <div class="meta">
-            <span>AI Orchestration · Stripe · Telegram</span><span>May 2020 – Present</span>
-            <span class="repo-link">github.com/T-Thomas1/on-wheels_detailing-crm ↗</span>
-          </div>
-          <div class="body">
-            <h3>On-Wheels Detailing — Founder & AI Agent Orchestration</h3>
-            <p>Founded and operate a detailing business with paying customers; wired up Stripe payment processing end to end.</p>
-            <ul class="highlights">
-              <li>Orchestrated a self-hosted AI agent to design and generate the business site via prompt-engineered role-play, with a no-customer-data-persisted privacy constraint</li>
-              <li>Built a Telegram agent layer delivering daily morning briefings and real-time lead alerts</li>
-              <li>Automated scheduled social content curation (M/W/F) with hashtag and engagement targeting</li>
-              <li>Deployed on DigitalOcean with Nginx, systemd, and Cloudflare DNS/SSL</li>
-            </ul>
-          </div>
-        </a>
       </div>
     </section>
 
@@ -176,19 +174,19 @@
         <div class="exp-card fade-up">
           <img class="favicon" src="https://www.google.com/s2/favicons?domain=magna.com&sz=32" alt="" width="24" height="24" onerror="this.style.display='none'">
           <div class="info">
-            <div class="role">Industry 4.0 / Automation Intern (Rotational)</div>
-            <div class="company">Magna Electric Vehicle Structures</div>
-            <div class="date">Sep 2023 – Sep 2024</div>
+            <div class="role">MAFACT Intern — Industrial IoT / Automation</div>
+            <div class="company">Magna EV Structures</div>
+            <div class="date">Sep 2023 – Jan 2024</div>
             <p>Built a worker-to-station assignment engine (C++/SQLite) with a weighted evaluateFit() scoring function that balanced line familiarity, station expertise, and rank — adopted by the plant and used during real shift changes. Developed an AR-based vision-inspection system for a tablet that performed model-based screw-position recognition and pass/fail logging using Vuforia Model Targets, Inductive Automation Ignition, CSV data pipelines, and Python API scripts. Built managerial monitoring systems with role-based authorization and least-privilege write access, with audit logging of manager changes.</p>
           </div>
         </div>
         <div class="exp-card fade-up">
           <img class="favicon" src="https://www.google.com/s2/favicons?domain=onwheelsdetailing.com&sz=32" alt="" width="24" height="24" onerror="this.style.display='none'">
           <div class="info">
-            <div class="role">Founder & AI Agent Orchestration</div>
+            <div class="role">Founder</div>
             <div class="company">On-Wheels Detailing</div>
             <div class="date">May 2020 – Present</div>
-            <p>Founded and operate a detailing business with paying customers. Wired up Stripe end to end and orchestrated a self-hosted AI agent that designs the site, delivers daily briefings, and alerts on real-time leads.</p>
+            <p>Founded and operate a detailing business with paying customers. Wired up Stripe end to end and built a Telegram layer around a prompt-engineered assistant for daily briefings and real-time lead alerts.</p>
           </div>
         </div>
       </div>
@@ -204,7 +202,7 @@
           <h3>B.S. Computer Science</h3>
           <div class="school">Wayne State University · GPA: 3.4/4.0</div>
           <div class="date">Graduated May 2026</div>
-          <p>Trustworthy AI coursework: LoRA/QLoRA, RLHF/DPO/GRPO, Red Teaming, Machine Unlearning (TOFU/WMDP), Agentic AI Safety, Grounded VLMs (LISA/GLaMM), Chain-of-Thought Reasoning, HarmBench/SafeChain.</p>
+          <p>Core coursework: Operating Systems, Database Management Systems, Networking, Distributed & Concurrent Programming, Computer Architecture. ML coursework: fine-tuning (LoRA/QLoRA), RLHF, red teaming, and machine unlearning.</p>
         </div>
       </div>
     </section>
@@ -215,20 +213,21 @@
       <h2 class="section-title">Technologies I work with</h2>
       <div class="skills-cloud">
         <div class="skill-category"><h3>Hands-On</h3></div>
-        <span class="skill-tag">Python</span><span class="skill-tag">PyTorch</span>
-        <span class="skill-tag">C++</span><span class="skill-tag">SQL / SQLite</span>
-        <span class="skill-tag">JavaScript</span><span class="skill-tag">Dart</span>
-        <span class="skill-tag">Docker</span><span class="skill-tag">Conformal Prediction</span>
-        <span class="skill-tag">Uncertainty Quantification</span><span class="skill-tag">LLM-as-Judge</span>
-        <span class="skill-tag">GPT-4.1-Nano</span><span class="skill-tag">Proxmox</span>
+        <span class="skill-tag">C++</span><span class="skill-tag">Python</span>
+        <span class="skill-tag">SQL / SQLite</span><span class="skill-tag">MySQL</span>
+        <span class="skill-tag">Data Pipelines</span><span class="skill-tag">API Development</span>
+        <span class="skill-tag">Inductive Automation Ignition</span><span class="skill-tag">Vuforia Model Targets</span>
+        <span class="skill-tag">Industrial IoT (IIoT)</span><span class="skill-tag">Azure</span>
+        <span class="skill-tag">Docker</span><span class="skill-tag">Linux</span>
+        <span class="skill-tag">Git / GitHub Workflow</span><span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Dart</span><span class="skill-tag">Proxmox</span>
         <span class="skill-tag">GPU Passthrough</span><span class="skill-tag">DigitalOcean</span>
         <span class="skill-tag">Nginx</span><span class="skill-tag">systemd</span>
         <span class="skill-tag">Stripe</span><span class="skill-tag">Telegram Bot API</span>
-        <span class="skill-tag">Git / GitHub Workflow</span><span class="skill-tag">Inductive Automation Ignition</span>
-        <span class="skill-tag">Vuforia Model Targets</span>
-        <span class="skill-tag">Machine Learning</span><span class="skill-tag">MySQL</span>
-        <span class="skill-tag">Data Pipelines</span><span class="skill-tag">API Development</span>
-        <span class="skill-tag">Algorithms & Data Structures</span>
+        <span class="skill-tag">Algorithms & Data Structures</span><span class="skill-tag">Machine Learning</span>
+        <span class="skill-tag">PyTorch</span><span class="skill-tag">Conformal Prediction</span>
+        <span class="skill-tag">Uncertainty Quantification</span><span class="skill-tag">LLM-as-Judge</span>
+        <span class="skill-tag">GPT-4.1-Nano</span>
         <div class="skill-category"><h3>Coursework</h3></div>
         <span class="skill-tag">LoRA / QLoRA</span><span class="skill-tag">RLHF / DPO / GRPO</span>
         <span class="skill-tag">Red Teaming</span><span class="skill-tag">Machine Unlearning</span>
@@ -243,13 +242,10 @@
       <h2 class="section-title">Get in touch</h2>
       <p class="section-desc">Available for opportunities in Detroit, Michigan (EST).</p>
       <div class="contact-grid">
-        <form class="contact-form fade-up" action="https://formspree.io/f/your-form-id" method="POST">
-          <input type="text" name="name" placeholder="Your name" required>
-          <input type="email" name="email" placeholder="Your email" required>
-          <input type="text" name="subject" placeholder="Subject">
-          <textarea name="message" placeholder="Tell me about your project or opportunity..." required></textarea>
-          <button type="submit">Send Message</button>
-        </form>
+        <div class="contact-form fade-up">
+          <p>Prefer to reach out directly? Email me:</p>
+          <a href="mailto:tasainthomas1@gmail.com" class="btn-accent">tasainthomas1@gmail.com</a>
+        </div>
         <div class="fade-up">
           <div class="contact-channels">
             <a href="mailto:tasainthomas1@gmail.com" class="contact-channel">
@@ -284,8 +280,9 @@
             <div class="av-title">Availability</div>
             <div class="av-text">
               <span class="av-dot"></span> Open to opportunities<br>
+              U.S. Citizen, eligible for security clearance<br>
               Detroit, Michigan · EST (UTC-5)<br>
-              Onsite preferred
+              Open to onsite / hybrid / remote
             </div>
           </div>
         </div>
@@ -296,33 +293,33 @@
     <section id="hire">
       <div class="section-label">Hire Me</div>
       <h2 class="section-title">Work history</h2>
-      <p class="section-desc">A track record across AI, automation, and full-stack engineering.</p>
+      <p class="section-desc">A track record across industrial automation, data, and full-stack engineering.</p>
       <div class="hire-grid">
         <div class="hire-card fade-up">
           <img class="favicon" src="https://www.google.com/s2/favicons?domain=magna.com&sz=32" alt="" width="24" height="24" onerror="this.style.display='none'">
           <div class="info">
-            <h3>Industry 4.0 / Automation Intern (Rotational)</h3>
-            <div class="co">Magna Electric Vehicle Structures</div>
-            <div class="dur">Sep 2023 – Sep 2024</div>
+            <h3>MAFACT Intern — Industrial IoT / Automation</h3>
+            <div class="co">Magna EV Structures</div>
+            <div class="dur">Sep 2023 – Jan 2024</div>
             <p>Worker-to-station assignment engine (weighted evaluateFit() scoring) adopted by the plant; AR vision-inspection system (Vuforia Model Targets, Inductive Automation Ignition); monitoring dashboards with role-based, least-privilege access.</p>
           </div>
         </div>
         <div class="hire-card fade-up">
           <img class="favicon" src="https://www.google.com/s2/favicons?domain=onwheelsdetailing.com&sz=32" alt="" width="24" height="24" onerror="this.style.display='none'">
           <div class="info">
-            <h3>Founder & AI Agent Orchestration</h3>
+            <h3>Founder</h3>
             <div class="co">On-Wheels Detailing</div>
             <div class="dur">May 2020 – Present</div>
-            <p>Real detailing business with paying customers. Stripe payments, a self-hosted AI agent, and a Telegram layer for briefings and lead alerts.</p>
+            <p>Real detailing business with paying customers. Stripe payments and a Telegram layer around a prompt-engineered assistant for briefings and lead alerts.</p>
           </div>
         </div>
         <div class="hire-card fade-up">
           <img class="favicon" src="https://www.google.com/s2/favicons?domain=wayne.edu&sz=32" alt="" width="24" height="24" onerror="this.style.display='none'">
           <div class="info">
-            <h3>CS Graduate — Trustworthy AI</h3>
+            <h3>CS Graduate — Systems & Software</h3>
             <div class="co">Wayne State University</div>
             <div class="dur">Graduated May 2026</div>
-            <p>GPA 3.4. Specialized in AI safety: LoRA, RLHF, red teaming, machine unlearning, grounded VLMs.</p>
+            <p>GPA 3.4. Core systems coursework (OS, databases, networking, architecture) with ML electives in fine-tuning, RLHF, and AI safety.</p>
           </div>
         </div>
       </div>
@@ -351,7 +348,7 @@
         <a href="https://www.linkedin.com/in/tasain-thomas-539867249" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="mailto:tasainthomas1@gmail.com">Email</a>
       </div>
-      <p class="footer-copy">&copy; 2026 SAIN-API. Crafting digital excellence for AI/ML.</p>
+      <p class="footer-copy">&copy; 2026 SAIN-API. Production software for the plant floor.</p>
     </div>
   </footer>
 
