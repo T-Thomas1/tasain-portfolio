@@ -37,7 +37,9 @@ On-Wheels runs a prompt-engineered assistant wired to Stripe payments and a Tele
 
 ## Tech stack
 
-**Hands-on** — Python, PyTorch, C++, SQL/SQLite, JavaScript, Dart, Docker, MySQL, Machine Learning, Data Pipelines, API Development, Algorithms & Data Structures, Conformal Prediction, Uncertainty Quantification, LLM-as-Judge, GPT-4.1-Nano, Proxmox, GPU Passthrough, DigitalOcean, Nginx, systemd, Stripe, Telegram Bot API, Inductive Automation Ignition, Vuforia Model Targets
+**Hands-on** — Python, PyTorch, C++, OOP, SQL/SQLite, JavaScript, Dart, Docker, MySQL, Machine Learning, Data Pipelines, API Development, Algorithms & Data Structures, Conformal Prediction, Uncertainty Quantification, LLM-as-Judge, GPT-4.1-Nano, Proxmox, GPU Passthrough, DigitalOcean, Nginx, systemd, Stripe, Telegram Bot API, Inductive Automation Ignition, Vuforia Model Targets
+
+**Practices** — Agile / Scrum, Unit Testing (pytest, JUnit), CI/CD (GitHub Actions), Design Patterns
 
 **Coursework** — LoRA/QLoRA, RLHF/DPO/GRPO, Red Teaming, Machine Unlearning, Grounded VLMs, Agentic AI Safety, Chain-of-Thought, HarmBench/SafeChain
 
